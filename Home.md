@@ -35,4 +35,5 @@ _example of a commit_
 
 You have now commited your first file.
 
-For the next page, branching follow this link:
+Next up: branching and checkouts.
+https://github.com/Sijmen1/Workshopforbeginnergit/wiki/Branches
