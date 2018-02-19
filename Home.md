@@ -2,7 +2,7 @@
 
 ## Step1 Check if you have git installed.
 Make sure you have installed git by opening the command line and using the command git --version . If git isn't installed yet,try installing it over here: https://git-scm.com/downloads.
-
+___
 ## Step2 Create the mapping needed and initialize your git project
 <img src="https://i.imgur.com/7rdfpS8.png | width=20" alt="Image didn't load" width="150" height="180"><br>
 1. Create a new empty map 
@@ -19,7 +19,7 @@ Make sure you have installed git by opening the command line and using the comma
 
 
 [[https://i.imgur.com/8uTziTy.png]]
-
+___
 ## 3 Your first commit.
 1. Add the following line to your main: System.out.println("first commit");
 2. Use the following command git stage <path to src folder>. This places the source folder(which the main is in) ready to commit.
