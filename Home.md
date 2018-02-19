@@ -9,4 +9,4 @@ Make sure you have installed git by opening the command line and using the comma
 2. Open the folder with the new project in it.
 
 3. Open the command line in that folder(Shift right click in windows+ open windows powershell) 
-https://imgur.com/a/ynqLN
+[[https://i.imgur.com/7rdfpS8.png]]
