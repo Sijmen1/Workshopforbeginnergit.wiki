@@ -19,7 +19,7 @@ Make sure you have installed git by opening the command line and using the comma
 
 [[https://i.imgur.com/8uTziTy.png]]
 
-##3 Your first commit.
+## 3 Your first commit.
 1. Add the following line to your main: System.out.println("first commit");
 2. Use the following command git stage <path to src folder>. This places the source folder(which the main is in) ready to commit.
 3. Use the program git commit. This will open a vim editor.
