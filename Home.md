@@ -16,3 +16,18 @@ Make sure you have installed git by opening the command line and using the comma
     2. git config -global user.name <Naam naar keuze binnen "">
     3. try git.init again
 
+
+[[https://i.imgur.com/8uTziTy.png]]
+
+##3 Your first commit.
+1. Add the following line to your main: System.out.println("first commit");
+2. Use the following command git stage <path to src folder>. This places the source folder(which the main is in) ready to commit.
+3. Use the program git commit. This will open a vim editor.
+    1.The following commands are useful here:
+    2.Press s to start writing in this command line
+    3.Press ctrl+c once you are done writing your message.
+    4.After pressing ctrl+c press :wq to save the file and close it.
+4. on top of the message write a commit message, this can be anything you want, except empty. Do not use hashtags since they make your message a comment.
+5. Save and close the file
+<br> [[https://i.imgur.com/3BLmd7D.png]]<be>
+_example of a commit_
