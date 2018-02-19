@@ -42,7 +42,8 @@ Do the following steps:
 1. use the command: git checkout cleanup
 2. in your code change the main text to: System.out.println("first commit step 2");
 3. commit your changes as shown in your first commit https://github.com/Sijmen1/Workshopforbeginnergit/wiki
+5. Close your java editor
 4. use the command: git checkout master
-5. open your main
+5. open your main with your java editor.
 
 As you can see, the branches now have varying code
