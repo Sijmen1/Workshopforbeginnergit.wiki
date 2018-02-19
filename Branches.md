@@ -39,7 +39,7 @@ git checkout [branchname]
 ___
 With this, you are allowed to switch to another work branch.
 Do the following steps:
-1. git checkout cleanup
+1. use the command: git checkout cleanup
 2. in your code change the main text to: System.out.println("first commit step 2");
 3. commit your changes as shown in your first commit https://github.com/Sijmen1/Workshopforbeginnergit/wiki
 4. use the command: git checkout master
