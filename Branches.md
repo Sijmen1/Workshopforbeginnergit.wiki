@@ -10,10 +10,8 @@ ___
 4. use the command git branch.
 <br>
 The commands in step 2 and 3 make the branches with the name cleanup and delete_able  
-The syntax is <br>
-___
-git branch /<name of branch/>
-<br>
-___
+The syntax is <p>
+git branch //<name of branch//>
+</p>
 You can try it a few more times if you are unsure of the workings. You now understand the basics of creating a branch
 The command git branch shows you what branch you are currently working on and what branches are active in your project.
