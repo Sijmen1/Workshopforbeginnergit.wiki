@@ -22,7 +22,7 @@ ___
 ___
 ## 3 Your first commit.
 1. Add the following line to your main: System.out.println("first commit");
-2. Use the following command git stage <path to src folder>. This places the source folder(which the main is in) ready to commit.
+2. Use the following command git stage \<path to src folder\>. This places the source folder(which the main is in) ready to commit.
 3. Use the program git commit. This will open a vim editor.
     1. The following commands are useful in the vim editor:
     2. Press s to start writing in this command line
