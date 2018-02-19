@@ -17,10 +17,11 @@ ___
 You can try it a few more times if you are unsure of the workings. You now understand the basics of creating a branch
 The command git branch shows you what branch you are currently working on and what branches are active in your project.
 ___
-## 2 Delete and rename branches 
+## 3 Delete and rename branches 
 You can both delete and rename branches.
 ___
 Delete command: git branch -d [name of branch]
+
 Rename command: git branch -m [name of the branch] [name you want the branch to have]
 ___
 Try it out with the commands:
@@ -30,3 +31,18 @@ git branch -d delete_able2
 Run git branch in between the commands to see the changes.
 
 Warning: Deletable is permanent and should only be used with caution, try to rename the branch if you made a spelling error.
+___
+## 4 Checkout a branch.
+The checkout command allows you to switch to another branch of git. 
+___
+git checkout [branchname]
+___
+With this, you are allowed to switch to another work branch.
+Do the following steps:
+1. git checkout cleanup
+2. in your code change the main text to: System.out.println("first commit step 2");
+3. commit your changes as shown in your first commit https://github.com/Sijmen1/Workshopforbeginnergit/wiki
+4. use the command: git checkout master
+5. open your main
+
+As you can see, the branches now have varying code
