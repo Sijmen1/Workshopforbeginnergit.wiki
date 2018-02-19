@@ -13,8 +13,8 @@ ___
 3. Open the command line in that folder(Shift right click in windows+ open windows powershell)
 4. In the command line type the following command : Git init .
 5. If you get a warning that there is no user set, use the following commands:
-    1. git config -global user.email [Email adrees placed within: ""]
-    2. git config -global user.name [Name placed within ""]
+    1. git config --global user.email [Email adrees placed within: ""]
+    2. git config --global user.name [Name placed within ""]
     3. try git.init again
 
 
