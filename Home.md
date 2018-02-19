@@ -34,3 +34,5 @@ Make sure you have installed git by opening the command line and using the comma
 _example of a commit_
 
 You have now commited your first file.
+
+For the next page, branching follow this link:
