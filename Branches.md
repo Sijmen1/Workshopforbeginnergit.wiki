@@ -30,7 +30,7 @@ git branch -d delete_able2
 
 Run git branch in between the commands to see the changes.
 
-Warning: Deletable is permanent and should only be used with caution, try to rename the branch if you made a spelling error.
+Warning: Deleting is permanent and should only be used with caution, normally try to rename the branch if you made a spelling error.
 ___
 ## 4 Checkout a branch.
 The checkout command allows you to switch to another branch of git. 
