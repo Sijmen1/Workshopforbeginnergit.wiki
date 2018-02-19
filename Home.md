@@ -31,3 +31,5 @@ Make sure you have installed git by opening the command line and using the comma
 5. Save and close the file
 <br> [[https://i.imgur.com/3BLmd7D.png]]<be>
 _example of a commit_
+
+You have now commited your first file.
