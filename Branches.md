@@ -7,10 +7,11 @@ ___
 1. Within your folder open the windows powershell.
 2. Use the command: git branch cleanup 
 3. use the command git branch delete_able
-
+4. use the command git branch.
 These commands make the branches with the name cleanup and delete_able  
 The syntax is
 ___
 git branch \<name of branch\>
 ___
+The command git branch shows you what branch you are currently working on.
 You can try it a few more times if you are unsure of the workings. You now understand the basics of creating a branch
