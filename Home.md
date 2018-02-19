@@ -14,5 +14,5 @@ Make sure you have installed git by opening the command line and using the comma
 5. If you get a warning that there is no user set, use the following commands:
     1. git config -global user.email <Email naar keuze binnen "">
     2. git config -global user.name <Naam naar keuze binnen "">
-    3. probeer nogmaals git.init
+    3. try git.init again
 
