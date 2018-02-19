@@ -13,8 +13,8 @@ ___
 3. Open the command line in that folder(Shift right click in windows+ open windows powershell)
 4. In the command line type the following command : Git init .
 5. If you get a warning that there is no user set, use the following commands:
-    1. git config -global user.email <Email naar keuze binnen "">
-    2. git config -global user.name <Naam naar keuze binnen "">
+    1. git config -global user.email [Email adrees placed within: ""]
+    2. git config -global user.name [Name placed within ""]
     3. try git.init again
 
 
@@ -22,7 +22,7 @@ ___
 ___
 ## 3 Your first commit.
 1. Add the following line to your main: System.out.println("first commit");
-2. Use the following command git stage \<path to src folder\>. This places the source folder(which the main is in) ready to commit.
+2. Use the following command git stage [path to src folder]. This places the source folder(which the main is in) ready to commit.
 3. Use the program git commit. This will open a vim editor.
     1. The following commands are useful in the vim editor:
     2. Press s to start writing in this command line
