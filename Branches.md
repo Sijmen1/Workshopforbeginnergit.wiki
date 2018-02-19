@@ -34,6 +34,7 @@ Warning: Deletable is permanent and should only be used with caution, try to ren
 ___
 ## 4 Checkout a branch.
 The checkout command allows you to switch to another branch of git. 
+https://i.imgur.com/izKeqD5.png
 ___
 git checkout [branchname]
 ___
