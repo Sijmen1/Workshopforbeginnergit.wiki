@@ -35,4 +35,4 @@ ___
 Add every map except the git map and the src to the .gitignore. Also make sure that all iml files get added to the gitignore. The final gitignore should look something like this:
 
 [[https://i.imgur.com/dX6b13L.png]]
-_it is still really simple, but depending on what you want to share this git can be really complicated._
+_it is still really simple, but depending on what you want to share this gitignore can be really complicated._
