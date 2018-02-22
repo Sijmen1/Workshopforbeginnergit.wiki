@@ -13,7 +13,7 @@ After this the code from both branches should be the same again.
 ## 2 A conflicted merge
 **Checkout the master branch and write into the main : System.out.println("I don't feel like doing this workshop but I have to because it is 5 percent of my grade");**
 
-**Commit your changes **
+**Commit your changes**
 
 **Checkout the cleanup branch and write into the main : System.out.println("I would be happier if I could sleep the day away");**
 
