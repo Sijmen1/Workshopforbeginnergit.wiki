@@ -38,4 +38,5 @@ Add every map except the git map and the src to the .gitignore. Also make sure t
 _it is still really simple, but depending on what you want to share this gitignore can be really complicated._
 
 # 2 Fixing a fex gitignore mistakes.
-Usually you add the .gitignore before you make a git structure, this prevents git from doing unnecessary work and makes sure that you don't sent all kinds of useless data. I did the order diffrently in this assigment so that you can see how to fix the git.
+Usually you add the .gitignore before you make a git structure, this prevents git from doing unnecessary work and makes sure that you don't sent all kinds of useless data that others can't use in their software. The reason we didn't add it directly is that it will happen that people make this mistake with git. So where you can skip this step if you directly add the gitignore we will now teach you how to fix your project if you do this too late.
+
