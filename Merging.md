@@ -37,4 +37,4 @@ You can solve this problem in 3 different ways:
 
 [[https://i.imgur.com/xi1l7dS.png]]
 
-**For now accept the second solution**
+**For now accept the third solution**
