@@ -1,5 +1,6 @@
 # The basics
-https://www.atlassian.com/git/tutorials/gitignore
+Some sources:
+https://www.atlassian.com/git/tutorials/gitignore gitignore information.
 ___
 ## Step1 Check if you have git installed.
 Make sure you have installed git by opening the command line and using the command git --version . If git isn't installed yet,try installing it over here: https://git-scm.com/downloads.
@@ -22,13 +23,11 @@ ___
 [[https://i.imgur.com/8uTziTy.png]]
 ___
 
-## Step 2 the .gitignore
+## 2 the .gitignore
 The gitignore is a very important document in git, it allows the person working to only include the code he wrote, this allows the makers of the code to share the code between different platforms that add different additional code. For example if you look at the actions of step 1, making the project in eclipse looks like this:
 [[https://i.imgur.com/SCbIpd6.png]]
 While in intellij it looks like this
 [[https://i.imgur.com/0kFeR04.png]]
-
-In this chapter I am explaining how to make a basic gitignore, more functionality can be found here: 
 
 ### 1 Making everything visible
 Make sure all maps are visible in your mapping structure and make file extensions visible
@@ -65,20 +64,4 @@ The final gitignore should look something like this:
 [[https://i.imgur.com/dX6b13L.png]]
 _it is still really simple in the examples, but depending on what you want to share this gitignore can be really complicated as more files and maps that you don't want to share get added._
 
-## 3 Your first commit.
-1. Add the following line to your main: System.out.println("first commit");
-2. Use the following command git stage [path to src folder]. This places the source folder(which the main is in) ready to commit.
-3. Use the program git commit. This will open a vim editor.
-    1. The following commands are useful in the vim editor:
-    2. Press s to start writing in this command line
-    3. Press ctrl+c once you are done writing your message.
-    4. After pressing ctrl+c press :wq to save the file and close it.
-4. on top of the message write a commit message, this can be anything you want, except empty. Do not use hashtags since they make your message a comment.
-5. Save and close the file
-<br> [[https://i.imgur.com/3BLmd7D.png]]<be>
-_example of a commit_
-
-You have now commited your first file.
-
-Next up: branching and checkouts.
-https://github.com/Sijmen1/Workshopforbeginnergit/wiki/Branches
+Next step, first commit:
