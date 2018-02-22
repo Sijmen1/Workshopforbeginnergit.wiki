@@ -37,7 +37,7 @@ Make sure all maps are visible in your mapping structure and make file extension
 To make the code compatible you make sure you don't share non man made code with github.
 
 ### 1 Making the .gitignore
-open the PowerShell again and write the following command: new-item .gitignore (this command is touch gitignore in Linux and Apple).
+open the PowerShell again and write the following command: new-item .gitignore (this command is 'touch .gitignore' in Linux and Apple).
 
 Open the file with notepad(or programs comparable to notepad).
 If everything is going according to plan your map should be looking something like this(the names of the maps can vary):
