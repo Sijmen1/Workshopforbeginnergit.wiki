@@ -27,11 +27,14 @@ If you look at your main now your code should look like this:
 [[https://i.imgur.com/O805XzX.png]]
 
 which contains the following useful information:
-[[https://i.imgur.com/B0zsIwG.png]]
+[[https://i.imgur.com/KlBWMqp.png]]
 
-You can fix this in 3 ways.
-1. Use the code above the line of "=" and remove all the other garbage
-2. Use the code below the line of "=" Use code below and remove all other garbage
-3. Make a custom solution.
+You can solve this problem in 3 different ways:
+
+1. Accept the original code of the master
+2. Accept the code of the cleanup
+3. Make a custom solution with both pieces of code. 
 
 [[https://i.imgur.com/xi1l7dS.png]]
+
+**For now accept the second solution**
