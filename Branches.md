@@ -49,6 +49,11 @@ Do the following steps:
 5. open your main with your java editor.
 
 As you can see, the branches now have varying code
+
+## Branching from other branches
+If you want to branch from another branch then the master branch just use the command branch checkout to get to another branch and then use the command git branch<branchname>
+The branch command always copies the branch you are currently working on.
+**make a branch called cleanup2 which is a copy of cleanup**
 ## The master branch.
 The master branch is the most important of all branches, it is the branch that has the current version of your code that works. Generally it is not advisable to ever work on the master branch unless you are hotfixing or merging. 
 
