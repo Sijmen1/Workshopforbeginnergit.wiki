@@ -1,3 +1,17 @@
 # What is merging
 
-In git you usually work with bigger teams on multiple branches, in order to merge a branch
+In git you usually work with bigger teams on multiple branches, if you are done working on a branch and you have working code you start merging. Merging is the process of updating the master with newer codes from newer branches.
+## 1 A clean merge.
+The cleanup code is more pretty then the default code, therefore, you can merge git cleanup with the master.
+___
+git merge \<name of branch\>
+* git merges(joins the code of the other branch with your current branch)
+___
+This command get's ran from the branch you want to merge with(usually the master branch). **checkout the master branch and use the command git merge cleanup**
+After this the code from both branches should be the same again.
+
+## 2 A conflicted merge
+**Checkout the master branch and write into the main : System.out.println("I don't feel like doing this workshop but I have to because it is 5 percent of my grade");**
+**Commit your changes**
+** Checkout the cleanup branch and write into the main : System.out.println("I would be happier if I could sleep the day away");
+**Commit your changes**
