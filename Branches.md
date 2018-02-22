@@ -21,7 +21,7 @@ ___
 You can both delete and rename branches.
 ___
 Delete command: git branch -d [name of branch]
-
+Force delete command(deletes branch even when changed): git branch -D [name of branch]
 Rename command: git branch -m [name of the branch] [name you want the branch to have]
 ___
 Try it out with the commands:
@@ -30,7 +30,7 @@ git branch -d delete_able2
 
 Run git branch in between the commands to see the changes.
 
-Warning: Deleting is permanent and should only be used with caution, normally try to rename the branch if you made a spelling error.
+Warning: Deleting is permanent and should only be used with caution, normally try to rename the branch if you made a spelling error. Deleting get's prevented if changes are made to this branch unless you force delete
 ___
 ## 4 Checkout a branch.
 The checkout command allows you to switch to another branch of git. 
