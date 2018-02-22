@@ -37,4 +37,6 @@ You can solve this problem in 3 different ways:
 
 [[https://i.imgur.com/xi1l7dS.png]]
 
-**For now accept the third solution**
+**For now accept the third solution by commiting it**
+
+Git conflicts are difficult to solve if you don't know that piece of code. Always make sure that your code works.
