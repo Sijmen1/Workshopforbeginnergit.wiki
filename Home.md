@@ -34,6 +34,8 @@ While in intellij it looks like this
 Make sure all maps are visible in your mapping structure and make file extensions visible
 [[https://i.imgur.com/cL8XOKw.png]]
 
+To make the code compatible you make sure you don't share non man made code with github.
+
 ### 1 Making the .gitignore
 open the PowerShell again and write the following command: new-item .gitignore (this command is touch gitignore in Linux and Apple).
 
