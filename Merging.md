@@ -25,13 +25,13 @@ Which houses the following useful information.
 
 If you look at your main now your code should look like this:
 [[https://i.imgur.com/O805XzX.png]]
-Which has the following useful info:
-[[https://i.imgur.com/KlBWMqp.png]]
 
-You can solve this problem in 3 diffrent ways:
-1. Accept the original code of the master
-2. Accept the code of the cleanup
-3. Make a custom solution with both pieces of code.
+which contains the following useful information:
+[[https://i.imgur.com/B0zsIwG.png]]
+
+You can fix this in 3 ways.
+1. Use the code above the line of "=" and remove all the other garbage
+2. Use the code below the line of "=" Use code below and remove all other garbage
+3. Make a custom solution.
+
 [[https://i.imgur.com/xi1l7dS.png]]
-
-**Use solution 4 for now**
