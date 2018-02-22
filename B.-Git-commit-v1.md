@@ -19,5 +19,10 @@ _example of a commit_
 
 You have now commited your first file.
 
+___
+git stage\<filename/foldername\>
+* It sometimes is more useful to commit one single file you then use this command.
+___
+
 Next up: branching and checkouts.
 https://github.com/Sijmen1/Workshopforbeginnergit/wiki/Branches
