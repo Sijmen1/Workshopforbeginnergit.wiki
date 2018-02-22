@@ -2,7 +2,7 @@
 
 This chapter will teach you how to commit, branch and merge in more detail.
 
-##1 better committing 
+##1 Committing while certain files are not ready
 
 **Create a new branch with the name newcode and checkout set branch.
 add a rule to java: System.out.println("moh git, moh problems");**
@@ -14,7 +14,6 @@ Now you have to merge with the other class without commiting the garbage section
 Sometimes it is better to specify what you want to commit:
 
 The method to achive this
-### method 1
 be specific with staging:
 Only stage the files you want to commit.
 **in the shell use the command git stage (path to file ending with main.java)**
@@ -25,7 +24,23 @@ Only stage the files you want to commit.
 
 **commit the rest of the files with the method learned before (because if you switch branches without saving these changes they are lost)**
 
-**checkout the master**
+**checkout the master git**
 
 **use the command git merge newcode2**
-If you check the code now you will see that the master has an empty garbage.java(he does create the java file in every class but it is empty), none of the broken code is taken with it. You can use this form of merging to prevent broken code from being sent out.
+If you check the code now you will see that the master has an empty garbage.java(it does create the java file in every class but it is empty), none of the broken code is taken with it. You can use this form of merging to prevent broken code from being sent out.
+
+##2 removing files from the git repo when code needs to be merged when broken
+**Checkout branch newcode**
+**create a new branch called newcode3**
+**Checkout newcode3**
+**give the main the following line System.out.println("out of lame jokes");**
+**Use the command: git ls-tree -r master --name-only**
+**this returns the name of all your tracked objects**
+___
+git rm \<path to filename/mapname\>
+* removes files from the git repository
+___
+**remove the garbage.java from the branch**
+**Stage and commit all files**
+**Checkout master branch**
+**merge newcode3**
