@@ -34,3 +34,4 @@ You can solve this problem in 3 diffrent ways:
 3. Make a custom solution with both pieces of code.
 [[https://i.imgur.com/xi1l7dS.png]]
 
+**Use solution 4 for now**
