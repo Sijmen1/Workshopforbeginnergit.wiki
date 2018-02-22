@@ -18,3 +18,10 @@ After this the code from both branches should be the same again.
 **Checkout the cleanup branch and write into the main : System.out.println("I would be happier if I could sleep the day away");**
 
 **Commit your changes**
+You now got a damaged commit with merge errors, The commandline will give an error that looks somewhat like this:
+[[https://i.imgur.com/GBKVLZ5.png]]
+Which houses the following useful information.
+[[https://i.imgur.com/3s1KlJ3.png]]
+
+If you look at your main now your code should look like this:
+[[https://i.imgur.com/undefined.png]]
