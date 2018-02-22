@@ -27,3 +27,10 @@ If you look at your main now your code should look like this:
 [[https://i.imgur.com/O805XzX.png]]
 Which has the following useful info:
 [[https://i.imgur.com/KlBWMqp.png]]
+
+You can solve this problem in 3 diffrent ways:
+1. Accept the original code of the master
+2. Accept the code of the cleanup
+3. Make a custom solution with both pieces of code.
+[[https://i.imgur.com/xi1l7dS.png]]
+
