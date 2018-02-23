@@ -37,7 +37,7 @@ ___
 
 After creating your repository and merging, it's finally time to write your first pull request. The pull request syntax is as follows: git request-pull [-p] [start] [url] [end], this looks very intimidating, but it's not so bad. 
 - The -p means you want to add patch text to your output, because you probably didn't create any patches, you can ignore this for now.
-- The start parameter is the place in the source repository you want your pull request to fit in, say you edited the v1.0 of an application, but the master is already at v1.2, you want to specifiy you made a patch for version v1.0. This is not something that we're going to use in our example right now, but in practice this is a very useful tool. The argument accepts SHA hash of the commits, these can be found on the commits tab in the repository.
+- The start parameter is the place in the source repository you want your pull request to fit in, say you edited the v1.0 of an application, but the master is already at v1.2, you want to specifiy you made a patch for version v1.0. This is not something that we're going to use in our example right now, but in practice this is a very useful tool. The argument accepts the SHA hash of the commits, these can be found on the commits tab in the repository.
 [[https://i.imgur.com/zfb0skz.png]]
 [[https://i.imgur.com/1MPuqJu.png]]
 - The url parameter is the repository you want to create the pull request **from**, this has to be repository that's visible to the people you send the pull request to. For now you don't have to worry about visibility, github defaults to having all your files be open to the public.
