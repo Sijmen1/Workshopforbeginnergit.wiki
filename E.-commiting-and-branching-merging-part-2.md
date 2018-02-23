@@ -24,3 +24,7 @@ ___
 Now you have branch with the garbage.java and a master branch that still doesn't have one.
 
 **Delete newcode 2 and newcode**
+
+These functions are mostly useful when your master needs partial updates or when you need to remove old code from the git.
+
+Next part: committing to github:
