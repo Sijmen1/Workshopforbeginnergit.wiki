@@ -42,3 +42,4 @@ You can solve this problem in 3 different ways:
 Git conflicts are difficult to solve if you don't know that piece of code. Always make sure that your code works.
 
 **For now delete cleanup one and cleanup2**
+https://github.com/Sijmen1/Workshopforbeginnergit/wiki/E.-commiting-and-branching-merging-part-2
