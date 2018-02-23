@@ -67,4 +67,4 @@ The final gitignore should look something like this:
 [[https://i.imgur.com/dX6b13L.png]]
 _it is still really simple in the examples, but depending on what you want to share this gitignore can be really complicated as more files and maps that you don't want to share get added._
 
-Next step, first commit: https://github.com/Sijmen1/Workshopforbeginnergit/wiki/Git-commit-v1
+Next step, first commit: https://github.com/Sijmen1/Workshopforbeginnergit/wiki/B.-Git-commit-v1
