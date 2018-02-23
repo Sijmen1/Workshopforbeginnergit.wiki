@@ -25,4 +25,4 @@ git stage\<filename/foldername\>
 ___
 
 Next up: branching and checkouts.
-https://github.com/Sijmen1/Workshopforbeginnergit/wiki/Branches
+https://github.com/Sijmen1/Workshopforbeginnergit/wiki/C.-Branches
