@@ -19,6 +19,3 @@ git fetch origin
 and 
 git checkout -b \<name of origin\>
 together.
-**in your github open your src map and the main, edit it to look diffrent from your current main.**
-
-then commit the changes with the commit change button in the bottom of the screen
