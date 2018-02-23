@@ -19,3 +19,5 @@ git fetch origin
 and 
 git checkout -b \<name of origin\>
 together.
+
+https://github.com/Sijmen1/Workshopforbeginnergit/wiki/G.Advanced-git:-pull-requests
