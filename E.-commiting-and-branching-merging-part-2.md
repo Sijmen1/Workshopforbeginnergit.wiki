@@ -37,3 +37,5 @@ this is don by the command git revert HEAD~1 -m [amount of commits in the past].
  
 So if you want to revert to the previous commit you can do git revert HEAD~1 -m 1.
 this wil create a new commit with the old application
+
+# doe dit nu niet
