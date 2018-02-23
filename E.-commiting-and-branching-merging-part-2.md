@@ -28,3 +28,4 @@ Now you have branch with the garbage.java and a master branch that still doesn't
 These functions are mostly useful when your master needs partial updates or when you need to remove old code from the git.
 
 Next part: committing to github:
+https://github.com/Sijmen1/Workshopforbeginnergit/wiki/F.-Sending-code-to-github.
