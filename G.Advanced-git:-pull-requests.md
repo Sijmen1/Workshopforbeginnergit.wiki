@@ -63,4 +63,5 @@ Actually creating a pull request is pretty simple;
 [[https://i.imgur.com/0TLLMAN.png]]
 6. Once you click on create pull request again, you'll be shown a screen with your pull request, and any conflicts it might cause in the main project.
 [[https://i.imgur.com/aBuH0ti.png]]
+https://github.com/Sijmen1/Workshopforbeginnergit/wiki/H.-Branch-strategy
 
