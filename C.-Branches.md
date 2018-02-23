@@ -57,4 +57,4 @@ The branch command always copies the branch you are currently working on.
 ## The master branch.
 The master branch is the most important of all branches, it is the branch that has the current version of your code that works. Generally it is not advisable to ever work on the master branch unless you are hotfixing or merging. 
 
-With that we go on to our next chapter: https://github.com/Sijmen1/Workshopforbeginnergit/wiki/Merging
+With that we go on to our next chapter: https://github.com/Sijmen1/Workshopforbeginnergit/wiki/D.-Merging
