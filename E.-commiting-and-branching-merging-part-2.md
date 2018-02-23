@@ -8,19 +8,28 @@ add a rule to java: System.out.println("moh git, moh problems");**
 [[https://i.imgur.com/ZwwCIBq.png]]
 ##2 removing files from the git repo when code needs to be merged when broken
 **Checkout branch newcode**
+
 **create a new branch called newcode2**
+
 **Checkout newcode2**
+
 **give the main the following line System.out.println("out of lame jokes");**
+
 **Use the command: git ls-tree -r master --name-only**
+
 **this returns the name of all your tracked objects**
 ___
 git rm \<path to filename/mapname\>
 * removes files from the git repository
 ___
 **remove the garbage.java from the branch**
+
 **Stage and commit all files**
+
 **Checkout master branch**
+
 **merge newcode2**
+
 Now you have branch with the garbage.java and a master branch that still doesn't have one.
 
 **Delete newcode 2 and newcode**
